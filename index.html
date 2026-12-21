@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F2EBDD" />
+  <title>Ruang Kampus — Portal Kampus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Ruang Kampus beranda">
+        <span class="brand-mark">R.</span>
+        <span>ruang<span class="brand-light">kampus</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a class="active" href="#beranda">Beranda</a>
+        <a href="#jelajahi">Jelajahi</a>
+        <a href="#tentang">Tentang</a>
+      </nav>
+      <a class="profile-link" href="#profil">
+        <span class="avatar">JD</span>
+        <span class="profile-name">John Doe</span>
+        <span class="chevron">⌄</span>
+      </a>
+    </header>
+
+    <main id="beranda">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> PORTAL INFORMASI KAMPUS</div>
+          <h1>Temukan hal baik,<br><em>mulai dari kampus.</em></h1>
+          <p>Satu ruang untuk mengikuti kabar, kegiatan, dan kesempatan yang membuat perjalanan kuliahmu lebih berarti.</p>
+          <a class="hero-cta" href="#jelajahi">Jelajahi portal <span>↗</span></a>
+        </div>
+        <div class="hero-art" aria-label="Ilustrasi abstrak kampus">
+          <div class="art-circle circle-one"></div>
+          <div class="art-circle circle-two"></div>
+          <div class="art-paper">
+            <span class="paper-kicker">CATATAN HARI INI</span>
+            <span class="paper-number">01</span>
+            <span class="paper-rule"></span>
+            <span class="paper-title">Make room<br>for growth.</span>
+            <span class="paper-date">LEARN · CONNECT · CREATE</span>
+            <span class="paper-stamp">RK<br>✳</span>
+          </div>
+          <span class="art-caption">YOUR CAMPUS, YOUR STORY.</span>
+          <span class="spark spark-a">✳</span><span class="spark spark-b">✳</span>
+        </div>
+      </section>
+
+      <section class="section-heading" id="jelajahi">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> THE CAMPUS BOARD</div>
+          <h2>Ada kabar <em>apa hari ini?</em></h2>
+        </div>
+        <a class="text-link" href="#semua">Lihat semua <span>↗</span></a>
+      </section>
+
+      <section class="poster-grid" id="semua" aria-label="Enam poster informasi kampus">
+        <a class="poster poster-feature" href="#agenda">
+          <div class="poster-top"><span>01 / AGENDA</span><span class="poster-arrow">↗</span></div>
+          <div class="feature-visual">
+            <div class="sun"></div><div class="arch arch-back"></div><div class="arch arch-front"></div>
+            <span class="visual-label">SAVE<br>THE DATE</span>
+          </div>
+          <div class="poster-bottom">
+            <span class="tag">ACARA KAMPUS</span>
+            <h3>Campus<br>Creative Day</h3>
+            <p>Ruang untuk ide, karya, dan kolaborasi baru.</p>
+            <span class="poster-meta">12 JANUARI 2027 · AUDITORIUM</span>
+          </div>
+        </a>
+
+        <a class="poster poster-navy" href="#beasiswa">
+          <div class="poster-top"><span>02 / OPPORTUNITY</span><span class="poster-arrow">↗</span></div>
+          <div class="poster-graphic scholarship-graphic">
+            <div class="orbit"></div><div class="orbit orbit-two"></div>
+            <span class="graphic-star">✳</span><span class="graphic-word">GROW<br>FURTHER.</span>
+            <span class="graphic-small">YOUR NEXT CHAPTER STARTS HERE</span>
+          </div>
+          <div class="poster-bottom">
+            <span class="tag tag-rose">BEASISWA</span>
+            <h3>Kesempatan<br>untuk berkembang.</h3>
+            <p>Jangan lewatkan informasi beasiswa terbaru.</p>
+            <span class="poster-meta">PENDAFTARAN DIBUKA</span>
+          </div>
+        </a>
+
+        <a class="poster poster-rose" href="#pengumuman">
+          <div class="poster-top"><span>03 / NOTICE</span><span class="poster-arrow">↗</span></div>
+          <div class="poster-graphic notice-graphic">
+            <span class="notice-label">A LITTLE<br>REMINDER</span>
+            <span class="notice-big">HEY,<br>STUDENT!</span>
+            <span class="notice-sticker">DON'T<br>MISS IT ↗</span>
+          </div>
+          <div class="poster-bottom">
+            <span class="tag">PENGUMUMAN</span>
+            <h3>Informasi penting<br>untukmu.</h3>
+            <p>Update akademik dan pengumuman resmi kampus.</p>
+            <span class="poster-meta">INFO AKADEMIK</span>
+          </div>
+        </a>
+
+        <a class="poster poster-photo" href="#komunitas">
+          <div class="poster-top"><span>04 / COMMUNITY</span><span class="poster-arrow">↗</span></div>
+          <div class="community-visual">
+            <div class="community-shape shape-one"></div><div class="community-shape shape-two"></div>
+            <span class="community-text">FIND<br>YOUR<br>PEOPLE.</span>
+            <span class="community-note">JOIN THE CIRCLE ✳</span>
+          </div>
+          <div class="poster-bottom">
+            <span class="tag">KOMUNITAS</span>
+            <h3>Temukan<br>lingkaranmu.</h3>
+            <p>Kenali UKM, organisasi, dan komunitas mahasiswa.</p>
+            <span class="poster-meta">CONNECT WITH OTHERS</span>
+          </div>
+        </a>
+
+        <a class="poster poster-minimal" href="#prestasi">
+          <div class="poster-top"><span>05 / ACHIEVEMENT</span><span class="poster-arrow">↗</span></div>
+          <div class="achievement-visual">
+            <span class="laurel">✳</span>
+            <span class="achievement-number">01</span>
+            <span class="achievement-caption">SMALL STEPS.<br>BIG IMPACT.</span>
+            <span class="achievement-line"></span>
+          </div>
+          <div class="poster-bottom">
+            <span class="tag">PRESTASI</span>
+            <h3>Karya mahasiswa,<br>cerita inspiratif.</h3>
+            <p>Rayakan pencapaian dan kontribusi mahasiswa.</p>
+            <span class="poster-meta">STUDENT SPOTLIGHT</span>
+          </div>
+        </a>
+
+        <a class="poster poster-last" href="#kalender">
+          <div class="poster-top"><span>06 / CALENDAR</span><span class="poster-arrow">↗</span></div>
+          <div class="calendar-visual">
+            <div class="calendar-card">
+              <span>JANUARY</span><strong>27</strong><i>WEDNESDAY</i>
+              <div class="calendar-dots"><b></b><b></b><b></b></div>
+            </div>
+            <span class="calendar-side">MARK<br>YOUR<br>DATE</span>
+          </div>
+          <div class="poster-bottom">
+            <span class="tag">KALENDER</span>
+            <h3>Rencanakan<br>langkah berikutnya.</h3>
+            <p>Jadwal kuliah, kegiatan, dan tanggal penting.</p>
+            <span class="poster-meta">CAMPUS SCHEDULE</span>
+          </div>
+        </a>
+      </section>
+
+      <section class="profile-strip" id="profil">
+        <div class="profile-icon">JD</div>
+        <div class="profile-copy">
+          <span class="eyebrow">YOUR SPACE</span>
+          <h2>Halo, John. <em>Siap berkembang?</em></h2>
+          <p>Lengkapi profilmu agar informasi kampus terasa lebih relevan.</p>
+        </div>
+        <a class="profile-button" href="#edit-profil">Lihat profil <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer id="tentang">
+      <a class="brand footer-brand" href="#"><span class="brand-mark">R.</span><span>ruang<span class="brand-light">kampus</span></span></a>
+      <span>Tempat informasi kampus bertemu cerita mahasiswa.</span>
+      <span class="footer-copy">© 2027 RUANG KAMPUS</span>
+    </footer>
+  </div>
+</body>
+</html>
