@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Status dan galat | Portal Kegiatan Kampus</title>
+<meta name="description" content="Kiblat desain Portal Kegiatan Kampus">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Lewati ke konten</a>
+<header class="nav-top on-navy">
+  <div class="wadah">
+    <a class="merek" href="kegiatan.html"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</a>
+    <nav aria-label="Menu utama" data-nav><ul class="nav-links"><li><a href="kegiatan.html">Kegiatan</a></li><li><a href="kegiatan-saya.html">Kegiatan Saya</a></li><li><a href="status.html" aria-current="page">Bantuan</a></li></ul></nav>
+    <div class="nav-aksi"><span class="teks-kecil">Peserta Contoh</span><a class="btn btn-di-navy btn-kecil" href="login.html">Keluar</a></div>
+    <button type="button" class="hamburger" data-drawer-open aria-label="Buka menu"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="isi" class="wadah halaman">
+  <h1>Pesan status dan halaman galat</h1>
+  <h2>Peringatan</h2>
+  <div class="alert alert-ok" role="status"><div><strong>Berhasil</strong><p>Pendaftaran kamu sudah tercatat.</p></div></div>
+  <div class="alert alert-warn" role="status"><div><strong>Perhatian</strong><p>Pendaftaran ditutup 2 hari lagi.</p></div></div>
+  <div class="alert alert-bad" role="alert"><div><strong>Gagal</strong><p>Kuota sudah penuh. Kamu belum terdaftar.</p></div></div>
+  <h2>Keadaan kosong</h2>
+  <div class="kosong"><div class="poster"><img src="assets/poster/placeholder.svg" alt="" width="300" height="400" loading="lazy"></div>
+    <h3>Belum ada kegiatan yang kamu ikuti</h3><p>Pilih kegiatan yang kamu minati, lalu daftar dari halaman detailnya.</p><a class="btn" href="kegiatan.html">Lihat kegiatan</a></div>
+  <h2 style="margin-block-start:var(--s6)">404 dan 403</h2>
+  <div class="kartu-umum"><h3>404. Halaman tidak ditemukan</h3><p>Alamat yang kamu buka tidak ada atau sudah dipindahkan.</p><a class="btn btn-tenang" href="kegiatan.html">Kembali ke daftar kegiatan</a></div>
+  <div class="kartu-umum" style="margin-block-start:var(--s4)"><h3>403. Akses ditolak</h3><p>Akunmu tidak punya izin untuk halaman ini. Hubungi admin jika menurutmu ini keliru.</p><a class="btn btn-tenang" href="kegiatan.html">Kembali</a></div>
+</main>
+<footer class="footer">
+  <div class="wadah"><p>Portal Kegiatan Kampus. Tugas Pemrograman Framework, STMIK Palangka Raya.</p></div>
+</footer>
+
+<script src="portal.js" defer></script>
+</body>
+</html>

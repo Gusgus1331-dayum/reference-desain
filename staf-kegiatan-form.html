@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Form kegiatan | Portal Kegiatan Kampus</title>
+<meta name="description" content="Kiblat desain Portal Kegiatan Kampus">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Lewati ke konten</a>
+<div class="app-staf on-navy-wrap">
+<header class="topbar-staf on-navy">
+  <button type="button" class="hamburger" data-drawer-open aria-label="Buka menu"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <span class="merek"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</span>
+</header>
+<aside class="sidebar on-navy" aria-label="Navigasi staf">
+  <a class="merek" href="staf-dashboard.html"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</a>
+  <nav aria-label="Menu staf" data-nav><ul><li><a href="staf-dashboard.html">Ringkasan</a></li><li><a href="staf-kegiatan.html" aria-current="page">Kegiatan</a></li><li><a href="staf-pendaftar.html">Pendaftar</a></li><li><a href="status.html">Bantuan</a></li></ul></nav>
+  <p class="sidebar-judul">Akun</p>
+  <ul><li><a href="login.html">Keluar</a></li></ul>
+</aside>
+<main id="isi" class="konten-staf"><div class="isi">
+<nav aria-label="Jejak halaman"><ol class="remah"><li><a href="staf-kegiatan.html">Kegiatan</a></li><li aria-current="page">Ubah kegiatan</li></ol></nav>
+<h1>Ubah kegiatan</h1>
+<form class="wadah-form" data-validasi action="#" method="post" enctype="multipart/form-data">
+  <div class="field"><label for="judul">Judul <span class="wajib">(wajib)</span></label><input id="judul" name="judul" value="Seminar Karier Teknologi" required maxlength="120" data-error="e-judul"><span id="e-judul" class="galat">Judul tidak boleh kosong.</span></div>
+  <div class="field"><label for="deskripsi">Deskripsi</label><textarea id="deskripsi" name="deskripsi">Pembicara dari tiga perusahaan perangkat lunak berbagi cara masuk ke dunia kerja.</textarea></div>
+  <div class="kolom-2">
+    <div class="field"><label for="tgl">Tanggal dan jam <span class="wajib">(wajib)</span></label><input id="tgl" name="tgl" type="datetime-local" value="2027-01-10T09:00" required data-error="e-tgl"><span id="e-tgl" class="galat">Isi tanggal dan jam kegiatan.</span></div>
+    <div class="field"><label for="tempat">Tempat</label><input id="tempat" name="tempat" value="Aula Utama"></div>
+    <div class="field"><label for="kuota">Kuota</label><input id="kuota" name="kuota" type="number" min="1" value="100" required data-error="e-kuota"><span id="e-kuota" class="galat">Kuota minimal 1 kursi.</span></div>
+    <div class="field"><label for="tutup">Pendaftaran ditutup</label><input id="tutup" name="tutup" type="date" value="2027-01-08"></div>
+  </div>
+  <fieldset class="field"><legend>Poster</legend>
+    <span class="petunjuk" id="h-poster">JPG, PNG, atau WebP. Maksimal 2 MB. Rasio 3:4 paling pas. Tanpa poster, portal memakai gambar bawaan.</span>
+    <div class="unggah-info"><div class="poster"><img src="assets/poster/p1-seminar.svg" alt="Poster saat ini" width="300" height="400"></div>
+    <div style="flex:1"><label for="poster" class="sr-only">Pilih berkas poster</label><input id="poster" name="poster" type="file" accept="image/jpeg,image/png,image/webp" aria-describedby="h-poster"></div></div>
+  </fieldset>
+  <div class="baris"><button class="btn" type="submit">Simpan perubahan</button><a class="btn btn-tenang" href="staf-kegiatan.html">Batal</a></div>
+</form>
+</div></main>
+</div>
+
+<script src="portal.js" defer></script>
+</body>
+</html>

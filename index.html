@@ -1,176 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#F2EBDD" />
-  <title>Ruang Kampus — Portal Kampus</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiblat desain | Portal Kegiatan Kampus</title>
+<meta name="description" content="Kiblat desain Portal Kegiatan Kampus">
+<link rel="stylesheet" href="portal.css">
 </head>
 <body>
-  <div class="page-shell">
-    <header class="topbar">
-      <a class="brand" href="#" aria-label="Ruang Kampus beranda">
-        <span class="brand-mark">R.</span>
-        <span>ruang<span class="brand-light">kampus</span></span>
-      </a>
-      <nav class="main-nav" aria-label="Navigasi utama">
-        <a class="active" href="#beranda">Beranda</a>
-        <a href="#jelajahi">Jelajahi</a>
-        <a href="#tentang">Tentang</a>
-      </nav>
-      <a class="profile-link" href="#profil">
-        <span class="avatar">JD</span>
-        <span class="profile-name">John Doe</span>
-        <span class="chevron">⌄</span>
-      </a>
-    </header>
-
-    <main id="beranda">
-      <section class="hero">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> PORTAL INFORMASI KAMPUS</div>
-          <h1>Temukan hal baik,<br><em>mulai dari kampus.</em></h1>
-          <p>Satu ruang untuk mengikuti kabar, kegiatan, dan kesempatan yang membuat perjalanan kuliahmu lebih berarti.</p>
-          <a class="hero-cta" href="#jelajahi">Jelajahi portal <span>↗</span></a>
-        </div>
-        <div class="hero-art" aria-label="Ilustrasi abstrak kampus">
-          <div class="art-circle circle-one"></div>
-          <div class="art-circle circle-two"></div>
-          <div class="art-paper">
-            <span class="paper-kicker">CATATAN HARI INI</span>
-            <span class="paper-number">01</span>
-            <span class="paper-rule"></span>
-            <span class="paper-title">Make room<br>for growth.</span>
-            <span class="paper-date">LEARN · CONNECT · CREATE</span>
-            <span class="paper-stamp">RK<br>✳</span>
-          </div>
-          <span class="art-caption">YOUR CAMPUS, YOUR STORY.</span>
-          <span class="spark spark-a">✳</span><span class="spark spark-b">✳</span>
-        </div>
-      </section>
-
-      <section class="section-heading" id="jelajahi">
-        <div>
-          <div class="eyebrow"><span class="eyebrow-line"></span> THE CAMPUS BOARD</div>
-          <h2>Ada kabar <em>apa hari ini?</em></h2>
-        </div>
-        <a class="text-link" href="#semua">Lihat semua <span>↗</span></a>
-      </section>
-
-      <section class="poster-grid" id="semua" aria-label="Enam poster informasi kampus">
-        <a class="poster poster-feature" href="#agenda">
-          <div class="poster-top"><span>01 / AGENDA</span><span class="poster-arrow">↗</span></div>
-          <div class="feature-visual">
-            <div class="sun"></div><div class="arch arch-back"></div><div class="arch arch-front"></div>
-            <span class="visual-label">SAVE<br>THE DATE</span>
-          </div>
-          <div class="poster-bottom">
-            <span class="tag">ACARA KAMPUS</span>
-            <h3>Campus<br>Creative Day</h3>
-            <p>Ruang untuk ide, karya, dan kolaborasi baru.</p>
-            <span class="poster-meta">12 JANUARI 2027 · AUDITORIUM</span>
-          </div>
-        </a>
-
-        <a class="poster poster-navy" href="#beasiswa">
-          <div class="poster-top"><span>02 / OPPORTUNITY</span><span class="poster-arrow">↗</span></div>
-          <div class="poster-graphic scholarship-graphic">
-            <div class="orbit"></div><div class="orbit orbit-two"></div>
-            <span class="graphic-star">✳</span><span class="graphic-word">GROW<br>FURTHER.</span>
-            <span class="graphic-small">YOUR NEXT CHAPTER STARTS HERE</span>
-          </div>
-          <div class="poster-bottom">
-            <span class="tag tag-rose">BEASISWA</span>
-            <h3>Kesempatan<br>untuk berkembang.</h3>
-            <p>Jangan lewatkan informasi beasiswa terbaru.</p>
-            <span class="poster-meta">PENDAFTARAN DIBUKA</span>
-          </div>
-        </a>
-
-        <a class="poster poster-rose" href="#pengumuman">
-          <div class="poster-top"><span>03 / NOTICE</span><span class="poster-arrow">↗</span></div>
-          <div class="poster-graphic notice-graphic">
-            <span class="notice-label">A LITTLE<br>REMINDER</span>
-            <span class="notice-big">HEY,<br>STUDENT!</span>
-            <span class="notice-sticker">DON'T<br>MISS IT ↗</span>
-          </div>
-          <div class="poster-bottom">
-            <span class="tag">PENGUMUMAN</span>
-            <h3>Informasi penting<br>untukmu.</h3>
-            <p>Update akademik dan pengumuman resmi kampus.</p>
-            <span class="poster-meta">INFO AKADEMIK</span>
-          </div>
-        </a>
-
-        <a class="poster poster-photo" href="#komunitas">
-          <div class="poster-top"><span>04 / COMMUNITY</span><span class="poster-arrow">↗</span></div>
-          <div class="community-visual">
-            <div class="community-shape shape-one"></div><div class="community-shape shape-two"></div>
-            <span class="community-text">FIND<br>YOUR<br>PEOPLE.</span>
-            <span class="community-note">JOIN THE CIRCLE ✳</span>
-          </div>
-          <div class="poster-bottom">
-            <span class="tag">KOMUNITAS</span>
-            <h3>Temukan<br>lingkaranmu.</h3>
-            <p>Kenali UKM, organisasi, dan komunitas mahasiswa.</p>
-            <span class="poster-meta">CONNECT WITH OTHERS</span>
-          </div>
-        </a>
-
-        <a class="poster poster-minimal" href="#prestasi">
-          <div class="poster-top"><span>05 / ACHIEVEMENT</span><span class="poster-arrow">↗</span></div>
-          <div class="achievement-visual">
-            <span class="laurel">✳</span>
-            <span class="achievement-number">01</span>
-            <span class="achievement-caption">SMALL STEPS.<br>BIG IMPACT.</span>
-            <span class="achievement-line"></span>
-          </div>
-          <div class="poster-bottom">
-            <span class="tag">PRESTASI</span>
-            <h3>Karya mahasiswa,<br>cerita inspiratif.</h3>
-            <p>Rayakan pencapaian dan kontribusi mahasiswa.</p>
-            <span class="poster-meta">STUDENT SPOTLIGHT</span>
-          </div>
-        </a>
-
-        <a class="poster poster-last" href="#kalender">
-          <div class="poster-top"><span>06 / CALENDAR</span><span class="poster-arrow">↗</span></div>
-          <div class="calendar-visual">
-            <div class="calendar-card">
-              <span>JANUARY</span><strong>27</strong><i>WEDNESDAY</i>
-              <div class="calendar-dots"><b></b><b></b><b></b></div>
-            </div>
-            <span class="calendar-side">MARK<br>YOUR<br>DATE</span>
-          </div>
-          <div class="poster-bottom">
-            <span class="tag">KALENDER</span>
-            <h3>Rencanakan<br>langkah berikutnya.</h3>
-            <p>Jadwal kuliah, kegiatan, dan tanggal penting.</p>
-            <span class="poster-meta">CAMPUS SCHEDULE</span>
-          </div>
-        </a>
-      </section>
-
-      <section class="profile-strip" id="profil">
-        <div class="profile-icon">JD</div>
-        <div class="profile-copy">
-          <span class="eyebrow">YOUR SPACE</span>
-          <h2>Halo, John. <em>Siap berkembang?</em></h2>
-          <p>Lengkapi profilmu agar informasi kampus terasa lebih relevan.</p>
-        </div>
-        <a class="profile-button" href="#edit-profil">Lihat profil <span>↗</span></a>
-      </section>
-    </main>
-
-    <footer id="tentang">
-      <a class="brand footer-brand" href="#"><span class="brand-mark">R.</span><span>ruang<span class="brand-light">kampus</span></span></a>
-      <span>Tempat informasi kampus bertemu cerita mahasiswa.</span>
-      <span class="footer-copy">© 2027 RUANG KAMPUS</span>
-    </footer>
+<a class="lewati" href="#isi">Lewati ke konten</a>
+<header class="nav-top on-navy">
+  <div class="wadah">
+    <a class="merek" href="kegiatan.html"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</a>
+    <nav aria-label="Menu utama" data-nav><ul class="nav-links"><li><a href="kegiatan.html">Kegiatan</a></li><li><a href="kegiatan-saya.html">Kegiatan Saya</a></li><li><a href="status.html">Bantuan</a></li></ul></nav>
+    <div class="nav-aksi"><span class="teks-kecil">Peserta Contoh</span><a class="btn btn-di-navy btn-kecil" href="login.html">Keluar</a></div>
+    <button type="button" class="hamburger" data-drawer-open aria-label="Buka menu"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
+</header>
+<main id="isi" class="wadah halaman">
+<div class="hero"><h1>Kiblat desain Portal Kegiatan Kampus</h1><p>Semua halaman portal mengikuti halaman ini. Tiap bagian menunjukkan komponen yang dipakai dan aturannya. Buka halaman contoh lewat tautan di bawah.</p></div>
+
+<section class="spesimen" aria-labelledby="s-warna"><h2 id="s-warna">1. Warna 60/30/10</h2>
+<div class="swatch-grid">
+<div class="swatch"><div class="swatch-warna" style="background:#EDE4D3;color:#1B2A49">Cream kusam</div><div class="swatch-teks"><p><code>#EDE4D3</code></p><p>60%. Latar halaman.</p></div></div>
+<div class="swatch"><div class="swatch-warna" style="background:#F3EBDC;color:#1B2A49">Cream kartu</div><div class="swatch-teks"><p><code>#F3EBDC</code></p><p>Kartu, panel, input, teks di atas navy atau rose.</p></div></div>
+<div class="swatch"><div class="swatch-warna" style="background:#1B2A49;color:#F3EBDC">Navy</div><div class="swatch-teks"><p><code>#1B2A49</code></p><p>30%. Header, sidebar, teks, garis rak.</p></div></div>
+<div class="swatch"><div class="swatch-warna" style="background:#B83B5E;color:#F3EBDC">Rose</div><div class="swatch-teks"><p><code>#B83B5E</code></p><p>10%. Hanya elemen yang bisa diklik.</p></div></div>
+</div>
+<p class="muted" style="margin-block-start:var(--s4)">Kontras (dihitung): navy di cream kusam 11,29:1, navy di cream kartu 12,03:1, cream kartu di rose 4,63:1, rose di cream kusam 4,35:1 (karena itu rose tidak dipakai sebagai teks kecil).</p></section>
+
+<section class="spesimen" aria-labelledby="s-tipe"><h2 id="s-tipe">2. Tipografi</h2>
+<h1>Judul 1, Literata</h1><h2>Judul 2, Literata</h2><h3>Judul 3, Literata</h3>
+<p>Isi memakai font sistem agar cepat dan terbaca. Panjang baris dibatasi sekitar 68 karakter supaya mata tidak capek. Link seperti <a href="#s-tipe">ini</a> berwarna navy dengan garis bawah rose.</p>
+<p class="teks-kecil muted">Teks kecil dan keterangan memakai navy redup (kontras 5,83:1).</p></section>
+
+<section class="spesimen" aria-labelledby="s-tombol"><h2 id="s-tombol">3. Tombol dan status</h2>
+<div class="baris"><button class="btn" type="button">Utama (rose)</button><button class="btn btn-tenang" type="button">Sekunder</button><button class="btn btn-bahaya" type="button">Hapus</button><button class="btn" type="button" disabled>Nonaktif</button></div>
+<p style="margin-block-start:var(--s4)" class="baris"><span class="badge badge-dibuka">Dibuka</span><span class="badge badge-penuh">Penuh</span><span class="badge badge-ditutup">Ditutup</span><span class="badge badge-selesai">Selesai</span><span class="badge badge-ok">Hadir</span><span class="badge badge-warn">Belum hadir</span><span class="badge badge-bad">Dibatalkan</span></p>
+<p class="muted">Status selalu berupa teks. Bentuk garis (penuh, putus-putus) membedakan status tanpa bergantung warna.</p></section>
+
+<section class="spesimen" aria-labelledby="s-rak"><h2 id="s-rak">4. Rak poster</h2>
+<p>Poster rasio 3:4 berdiri di atas garis rak. Dua kolom di HP, tiga kolom mulai 640 px. Di laptop, poster miring dan naik saat disorot. Di HP dan saat gerak dikurangi, efek mati.</p>
+<ul class="rak"><li class="kartu">
+  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p1-seminar.svg" alt="" width="300" height="400" loading="lazy"></div></div>
+  <div class="kartu-info">
+    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Seminar Karier Teknologi</a></h3>
+    <p class="kartu-meta">Sab, 10 Jan 2027, 09.00</p><p class="kartu-meta">Aula Utama</p>
+    <div class="kartu-baris"><span class="badge badge-dibuka">Dibuka</span><button type="button" class="fav kartu-fav" aria-pressed="true" aria-label="Simpan Seminar Karier Teknologi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Tersimpan</span></button></div>
+  </div>
+</li><li class="kartu">
+  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p2-lomba.svg" alt="" width="300" height="400" loading="lazy"></div></div>
+  <div class="kartu-info">
+    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Lomba Desain Poster Digital</a></h3>
+    <p class="kartu-meta">Sen, 12 Jan 2027, 08.00</p><p class="kartu-meta">Lab Multimedia</p>
+    <div class="kartu-baris"><span class="badge badge-dibuka">Dibuka</span><button type="button" class="fav kartu-fav" aria-pressed="false" aria-label="Simpan Lomba Desain Poster Digital"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Simpan</span></button></div>
+  </div>
+</li><li class="kartu">
+  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p3-workshop.svg" alt="" width="300" height="400" loading="lazy"></div></div>
+  <div class="kartu-info">
+    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Workshop Dasar Basis Data</a></h3>
+    <p class="kartu-meta">Rab, 14 Jan 2027, 13.00</p><p class="kartu-meta">Lab Komputer 2</p>
+    <div class="kartu-baris"><span class="badge badge-penuh">Penuh</span><button type="button" class="fav kartu-fav" aria-pressed="false" aria-label="Simpan Workshop Dasar Basis Data"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Simpan</span></button></div>
+  </div>
+</li></ul></section>
+
+<section class="spesimen" aria-labelledby="s-form"><h2 id="s-form">5. Formulir</h2>
+<form class="wadah-form" data-validasi action="#"><div class="field"><label for="x-email">Email <span class="wajib">(wajib)</span></label><span class="petunjuk" id="h-x">Coba isi teks salah, lalu pindah kolom.</span><input id="x-email" type="email" required data-error="e-x" aria-describedby="h-x"><span id="e-x" class="galat">Isi email dengan format nama@contoh.ac.id.</span></div><button class="btn" type="submit">Kirim</button></form></section>
+
+<section class="spesimen" aria-labelledby="s-halaman"><h2 id="s-halaman">6. Halaman contoh</h2>
+<h3>Mahasiswa (navbar atas)</h3><ul><li><a href="kegiatan.html">Daftar kegiatan</a></li><li><a href="kegiatan-detail.html">Detail kegiatan</a></li><li><a href="kegiatan-saya.html">Kegiatan Saya (tab, sertifikat)</a></li><li><a href="login.html">Masuk</a> dan <a href="daftar.html">Daftar</a></li></ul>
+<h3>Staf (sidebar kiri)</h3><ul><li><a href="staf-dashboard.html">Ringkasan</a></li><li><a href="staf-kegiatan.html">Tabel kegiatan, dialog hapus</a></li><li><a href="staf-kegiatan-form.html">Form kegiatan, unggah poster</a></li><li><a href="staf-pendaftar.html">Pendaftar, tandai hadir</a></li></ul>
+<h3>Lainnya</h3><ul><li><a href="status.html">Peringatan, keadaan kosong, 403 dan 404</a></li></ul></section>
+</main>
+<footer class="footer">
+  <div class="wadah"><p>Portal Kegiatan Kampus. Tugas Pemrograman Framework, STMIK Palangka Raya.</p></div>
+</footer>
+
+<script src="portal.js" defer></script>
 </body>
 </html>

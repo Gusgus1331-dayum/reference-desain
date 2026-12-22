@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masuk | Portal Kegiatan Kampus</title>
+<meta name="description" content="Kiblat desain Portal Kegiatan Kampus">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Lewati ke konten</a>
+<header class="nav-top on-navy">
+  <div class="wadah">
+    <a class="merek" href="kegiatan.html"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</a>
+    <nav aria-label="Menu utama" data-nav><ul class="nav-links"><li><a href="kegiatan.html">Kegiatan</a></li><li><a href="login.html">Masuk</a></li><li><a href="daftar.html">Daftar</a></li></ul></nav>
+    <div class="nav-aksi"><a class="btn btn-di-navy btn-kecil" href="login.html">Masuk</a><a class="btn btn-kecil" href="daftar.html">Daftar</a></div>
+    <button type="button" class="hamburger" data-drawer-open aria-label="Buka menu"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="isi" class="auth wadah-sempit">
+  <div class="kartu-umum">
+    <h1>Masuk</h1>
+    <div class="alert alert-bad" role="alert"><div><strong>Gagal masuk</strong><p>Email atau kata sandi tidak cocok. Periksa lagi lalu coba sekali lagi.</p></div></div>
+    <form data-validasi action="#" method="post">
+      <div class="field"><label for="email">Email kampus</label><input id="email" name="email" type="email" autocomplete="username" required data-error="e-email"><span id="e-email" class="galat">Isi email dengan format nama@contoh.ac.id.</span></div>
+      <div class="field"><label for="sandi">Kata sandi</label><input id="sandi" name="sandi" type="password" autocomplete="current-password" required minlength="8" data-error="e-sandi"><span id="e-sandi" class="galat">Kata sandi minimal 8 karakter.</span></div>
+      <button class="btn btn-penuh" type="submit">Masuk</button>
+    </form>
+    <p style="margin-block-start:var(--s4)">Belum punya akun? <a href="daftar.html">Daftar</a></p>
+  </div>
+</main>
+
+<script src="portal.js" defer></script>
+</body>
+</html>
