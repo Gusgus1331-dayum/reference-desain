@@ -1,93 +1,445 @@
 <!doctype html>
 <html lang="id">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kiblat desain | Portal Kegiatan Kampus</title>
-<meta name="description" content="Kiblat desain Portal Kegiatan Kampus">
-<script>try{var t=localStorage.getItem("portal-tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="stylesheet" href="portal.css">
-</head>
-<body>
-<a class="lewati" href="#isi">Lewati ke konten</a>
-<header class="nav-top on-navy">
-  <div class="wadah">
-    <a class="merek" href="kegiatan.html"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</a>
-    <nav aria-label="Menu utama" data-nav><ul class="nav-links"><li><a href="kegiatan.html">Kegiatan</a></li><li><a href="kegiatan-saya.html">Kegiatan Saya</a></li><li><a href="status.html">Bantuan</a></li></ul></nav>
-    <div class="nav-aksi"><span class="teks-kecil">Peserta Contoh</span><a class="btn btn-di-navy btn-kecil" href="login.html">Keluar</a></div>
-    <button type="button" class="ikon-btn tema-btn" data-tema aria-pressed="false" aria-label="Mode gelap" title="Mode gelap"><svg class="ikon ikon-bulan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ikon ikon-matahari" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
-    <button type="button" class="hamburger" data-drawer-open aria-label="Buka menu"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  </div>
-</header>
-<main id="isi" class="wadah halaman">
-<div class="hero"><h1>Kiblat desain Portal Kegiatan Kampus</h1><p>Semua halaman portal mengikuti halaman ini. Tiap bagian menunjukkan komponen yang dipakai dan aturannya. Buka halaman contoh lewat tautan di bawah.</p></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kiblat desain | Portal Kegiatan Kampus</title>
+    <meta name="description" content="Kiblat desain Portal Kegiatan Kampus" />
+    <script>
+      try {
+        var t = localStorage.getItem("portal-tema");
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="portal.css" />
+  </head>
+  <body>
+    <a class="lewati" href="#isi">Lewati ke konten</a>
+    <header class="nav-top on-navy">
+      <div class="wadah">
+        <a class="merek" href="kegiatan.html"
+          ><svg
+            class="ikon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14" />
+          </svg>
+          Portal Kegiatan</a
+        >
+        <nav aria-label="Menu utama" data-nav>
+          <ul class="nav-links">
+            <li><a href="kegiatan.html">Kegiatan</a></li>
+            <li><a href="kegiatan-saya.html">Kegiatan Saya</a></li>
+            <li><a href="status.html">Bantuan</a></li>
+          </ul>
+        </nav>
+        <div class="nav-aksi">
+          <span class="teks-kecil">Peserta Contoh</span
+          ><a class="btn btn-di-navy btn-kecil" href="login.html">Keluar</a>
+        </div>
+        <button
+          type="button"
+          class="ikon-btn tema-btn"
+          data-tema
+          aria-pressed="false"
+          aria-label="Mode gelap"
+          title="Mode gelap"
+        >
+          <svg
+            class="ikon ikon-bulan"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" /></svg
+          ><svg
+            class="ikon ikon-matahari"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+            />
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="hamburger"
+          data-drawer-open
+          aria-label="Buka menu"
+        >
+          <svg
+            class="ikon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main id="isi" class="wadah halaman">
+      <div class="hero">
+        <h1>Kiblat semabhayang yohan</h1>
+        <p>
+          Semua halaman portal mengikuti halaman ini. Tiap bagian menunjukkan
+          komponen yang dipakai dan aturannya. Buka halaman contoh lewat tautan
+          di bawah.
+        </p>
+      </div>
 
-<section class="spesimen" aria-labelledby="s-warna"><h2 id="s-warna">1. Warna 60/30/10</h2>
-<div class="swatch-grid">
-<div class="swatch"><div class="swatch-warna" style="background:#EDE4D3;color:#1B2A49">Cream kusam</div><div class="swatch-teks"><p><code>#EDE4D3</code></p><p>60%. Latar halaman.</p></div></div>
-<div class="swatch"><div class="swatch-warna" style="background:#F3EBDC;color:#1B2A49">Cream kartu</div><div class="swatch-teks"><p><code>#F3EBDC</code></p><p>Kartu, panel, input, teks di atas navy atau rose.</p></div></div>
-<div class="swatch"><div class="swatch-warna" style="background:#1B2A49;color:#F3EBDC">Navy</div><div class="swatch-teks"><p><code>#1B2A49</code></p><p>30%. Header, sidebar, teks, garis rak.</p></div></div>
-<div class="swatch"><div class="swatch-warna" style="background:#B83B5E;color:#F3EBDC">Rose</div><div class="swatch-teks"><p><code>#B83B5E</code></p><p>10%. Hanya elemen yang bisa diklik.</p></div></div>
-</div>
-<p class="muted" style="margin-block-start:var(--s4)">Kontras (dihitung): navy di cream kusam 11,29:1, navy di cream kartu 12,03:1, cream kartu di rose 4,63:1, rose di cream kusam 4,35:1 (karena itu rose tidak dipakai sebagai teks kecil).</p></section>
+      <section class="spesimen" aria-labelledby="s-warna">
+        <h2 id="s-warna">1. Warna 60/30/10</h2>
+        <div class="swatch-grid">
+          <div class="swatch">
+            <div
+              class="swatch-warna"
+              style="background: #ede4d3; color: #1b2a49"
+            >
+              Cream kusam
+            </div>
+            <div class="swatch-teks">
+              <p><code>#EDE4D3</code></p>
+              <p>60%. Latar halaman.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div
+              class="swatch-warna"
+              style="background: #f3ebdc; color: #1b2a49"
+            >
+              Cream kartu
+            </div>
+            <div class="swatch-teks">
+              <p><code>#F3EBDC</code></p>
+              <p>Kartu, panel, input, teks di atas navy atau rose.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div
+              class="swatch-warna"
+              style="background: #1b2a49; color: #f3ebdc"
+            >
+              Navy
+            </div>
+            <div class="swatch-teks">
+              <p><code>#1B2A49</code></p>
+              <p>30%. Header, sidebar, teks, garis rak.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div
+              class="swatch-warna"
+              style="background: #b83b5e; color: #f3ebdc"
+            >
+              Rose
+            </div>
+            <div class="swatch-teks">
+              <p><code>#B83B5E</code></p>
+              <p>10%. Hanya elemen yang bisa diklik.</p>
+            </div>
+          </div>
+        </div>
+        <p class="muted" style="margin-block-start: var(--s4)">
+          Kontras (dihitung): navy di cream kusam 11,29:1, navy di cream kartu
+          12,03:1, cream kartu di rose 4,63:1, rose di cream kusam 4,35:1
+          (karena itu rose tidak dipakai sebagai teks kecil).
+        </p>
+      </section>
 
-<section class="spesimen" aria-labelledby="s-gelap"><h2 id="s-gelap">Mode terang dan gelap</h2>
-<p>Portal mengikuti pengaturan sistem pengguna. Tombol bulan di header memaksa salah satu mode dan pilihannya diingat di peramban. Navy, cream, dan rose tetap jadi identitas: di mode gelap, cream berpindah dari latar ke teks dan garis rak.</p>
-<div class="swatch-grid">
-<div class="swatch"><div class="swatch-warna" style="background:#111A2E;color:#EDE4D3">Latar gelap</div><div class="swatch-teks"><p><code>#111A2E</code></p><p>Latar halaman.</p></div></div>
-<div class="swatch"><div class="swatch-warna" style="background:#1A2540;color:#EDE4D3">Kartu gelap</div><div class="swatch-teks"><p><code>#1A2540</code></p><p>Kartu, panel, input.</p></div></div>
-<div class="swatch"><div class="swatch-warna" style="background:#0A1020;color:#F3EBDC">Navy gelap</div><div class="swatch-teks"><p><code>#0A1020</code></p><p>Navbar, sidebar, footer, header tabel.</p></div></div>
-<div class="swatch"><div class="swatch-warna" style="background:#EDE4D3;color:#111A2E">Teks (ink)</div><div class="swatch-teks"><p><code>#EDE4D3</code></p><p>Teks, garis, garis rak.</p></div></div>
-</div>
-<p class="muted" style="margin-block-start:var(--s4)">Rose tetap <code>#B83B5E</code> di dua mode, hanya untuk elemen yang bisa diklik.</p></section>
+      <section class="spesimen" aria-labelledby="s-gelap">
+        <h2 id="s-gelap">Mode terang dan gelap</h2>
+        <p>
+          Portal mengikuti pengaturan sistem pengguna. Tombol bulan di header
+          memaksa salah satu mode dan pilihannya diingat di peramban. Navy,
+          cream, dan rose tetap jadi identitas: di mode gelap, cream berpindah
+          dari latar ke teks dan garis rak.
+        </p>
+        <div class="swatch-grid">
+          <div class="swatch">
+            <div
+              class="swatch-warna"
+              style="background: #111a2e; color: #ede4d3"
+            >
+              Latar gelap
+            </div>
+            <div class="swatch-teks">
+              <p><code>#111A2E</code></p>
+              <p>Latar halaman.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div
+              class="swatch-warna"
+              style="background: #1a2540; color: #ede4d3"
+            >
+              Kartu gelap
+            </div>
+            <div class="swatch-teks">
+              <p><code>#1A2540</code></p>
+              <p>Kartu, panel, input.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div
+              class="swatch-warna"
+              style="background: #0a1020; color: #f3ebdc"
+            >
+              Navy gelap
+            </div>
+            <div class="swatch-teks">
+              <p><code>#0A1020</code></p>
+              <p>Navbar, sidebar, footer, header tabel.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div
+              class="swatch-warna"
+              style="background: #ede4d3; color: #111a2e"
+            >
+              Teks (ink)
+            </div>
+            <div class="swatch-teks">
+              <p><code>#EDE4D3</code></p>
+              <p>Teks, garis, garis rak.</p>
+            </div>
+          </div>
+        </div>
+        <p class="muted" style="margin-block-start: var(--s4)">
+          Rose tetap <code>#B83B5E</code> di dua mode, hanya untuk elemen yang
+          bisa diklik.
+        </p>
+      </section>
 
-<section class="spesimen" aria-labelledby="s-tipe"><h2 id="s-tipe">2. Tipografi</h2>
-<h1>Judul 1, Literata</h1><h2>Judul 2, Literata</h2><h3>Judul 3, Literata</h3>
-<p>Isi memakai font sistem agar cepat dan terbaca. Panjang baris dibatasi sekitar 68 karakter supaya mata tidak capek. Link seperti <a href="#s-tipe">ini</a> berwarna navy dengan garis bawah rose.</p>
-<p class="teks-kecil muted">Teks kecil dan keterangan memakai navy redup (kontras 5,83:1).</p></section>
+      <section class="spesimen" aria-labelledby="s-tipe">
+        <h2 id="s-tipe">2. Tipografi</h2>
+        <h1>Judul 1, Literata</h1>
+        <h2>Judul 2, Literata</h2>
+        <h3>Judul 3, Literata</h3>
+        <p>
+          Isi memakai font sistem agar cepat dan terbaca. Panjang baris dibatasi
+          sekitar 68 karakter supaya mata tidak capek. Link seperti
+          <a href="#s-tipe">ini</a> berwarna navy dengan garis bawah rose.
+        </p>
+        <p class="teks-kecil muted">
+          Teks kecil dan keterangan memakai navy redup (kontras 5,83:1).
+        </p>
+      </section>
 
-<section class="spesimen" aria-labelledby="s-tombol"><h2 id="s-tombol">3. Tombol dan status</h2>
-<div class="baris"><button class="btn" type="button">Utama (rose)</button><button class="btn btn-tenang" type="button">Sekunder</button><button class="btn btn-bahaya" type="button">Hapus</button><button class="btn" type="button" disabled>Nonaktif</button></div>
-<p style="margin-block-start:var(--s4)" class="baris"><span class="badge badge-dibuka">Dibuka</span><span class="badge badge-penuh">Penuh</span><span class="badge badge-ditutup">Ditutup</span><span class="badge badge-selesai">Selesai</span><span class="badge badge-ok">Hadir</span><span class="badge badge-warn">Belum hadir</span><span class="badge badge-bad">Dibatalkan</span></p>
-<p class="muted">Status selalu berupa teks. Bentuk garis (penuh, putus-putus) membedakan status tanpa bergantung warna.</p></section>
+      <section class="spesimen" aria-labelledby="s-tombol">
+        <h2 id="s-tombol">3. Tombol dan status</h2>
+        <div class="baris">
+          <button class="btn" type="button">Utama (rose)</button
+          ><button class="btn btn-tenang" type="button">Sekunder</button
+          ><button class="btn btn-bahaya" type="button">Hapus</button
+          ><button class="btn" type="button" disabled>Nonaktif</button>
+        </div>
+        <p style="margin-block-start: var(--s4)" class="baris">
+          <span class="badge badge-dibuka">Dibuka</span
+          ><span class="badge badge-penuh">Penuh</span
+          ><span class="badge badge-ditutup">Ditutup</span
+          ><span class="badge badge-selesai">Selesai</span
+          ><span class="badge badge-ok">Hadir</span
+          ><span class="badge badge-warn">Belum hadir</span
+          ><span class="badge badge-bad">Dibatalkan</span>
+        </p>
+        <p class="muted">
+          Status selalu berupa teks. Bentuk garis (penuh, putus-putus)
+          membedakan status tanpa bergantung warna.
+        </p>
+      </section>
 
-<section class="spesimen" aria-labelledby="s-rak"><h2 id="s-rak">4. Rak poster</h2>
-<p>Poster rasio 3:4 berdiri di atas garis rak. Dua kolom di HP, tiga kolom mulai 640 px. Di laptop, poster miring dan naik saat disorot. Di HP dan saat gerak dikurangi, efek mati.</p>
-<ul class="rak"><li class="kartu">
-  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p1-seminar.svg" alt="" width="300" height="400" loading="lazy"></div></div>
-  <div class="kartu-info">
-    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Seminar Karier Teknologi</a></h3>
-    <p class="kartu-meta">Sab, 10 Jan 2027, 09.00</p><p class="kartu-meta">Aula Utama</p>
-    <div class="kartu-baris"><span class="badge badge-dibuka">Dibuka</span><button type="button" class="fav kartu-fav" aria-pressed="true" aria-label="Simpan Seminar Karier Teknologi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Tersimpan</span></button></div>
-  </div>
-</li><li class="kartu">
-  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p2-lomba.svg" alt="" width="300" height="400" loading="lazy"></div></div>
-  <div class="kartu-info">
-    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Lomba Desain Poster Digital</a></h3>
-    <p class="kartu-meta">Sen, 12 Jan 2027, 08.00</p><p class="kartu-meta">Lab Multimedia</p>
-    <div class="kartu-baris"><span class="badge badge-dibuka">Dibuka</span><button type="button" class="fav kartu-fav" aria-pressed="false" aria-label="Simpan Lomba Desain Poster Digital"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Simpan</span></button></div>
-  </div>
-</li><li class="kartu">
-  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p3-workshop.svg" alt="" width="300" height="400" loading="lazy"></div></div>
-  <div class="kartu-info">
-    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Workshop Dasar Basis Data</a></h3>
-    <p class="kartu-meta">Rab, 14 Jan 2027, 13.00</p><p class="kartu-meta">Lab Komputer 2</p>
-    <div class="kartu-baris"><span class="badge badge-penuh">Penuh</span><button type="button" class="fav kartu-fav" aria-pressed="false" aria-label="Simpan Workshop Dasar Basis Data"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Simpan</span></button></div>
-  </div>
-</li></ul></section>
+      <section class="spesimen" aria-labelledby="s-rak">
+        <h2 id="s-rak">4. Rak poster</h2>
+        <p>
+          Poster rasio 3:4 berdiri di atas garis rak. Dua kolom di HP, tiga
+          kolom mulai 640 px. Di laptop, poster miring dan naik saat disorot. Di
+          HP dan saat gerak dikurangi, efek mati.
+        </p>
+        <ul class="rak">
+          <li class="kartu">
+            <div class="kartu-rak">
+              <div class="poster">
+                <img
+                  src="assets/poster/p1-seminar.svg"
+                  alt=""
+                  width="300"
+                  height="400"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="kartu-info">
+              <h3 class="kartu-judul">
+                <a href="kegiatan-detail.html">Seminar Karier Teknologi</a>
+              </h3>
+              <p class="kartu-meta">Sab, 10 Jan 2027, 09.00</p>
+              <p class="kartu-meta">Aula Utama</p>
+              <div class="kartu-baris">
+                <span class="badge badge-dibuka">Dibuka</span
+                ><button
+                  type="button"
+                  class="fav kartu-fav"
+                  aria-pressed="true"
+                  aria-label="Simpan Seminar Karier Teknologi"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"
+                    /></svg
+                  ><span data-teks>Tersimpan</span>
+                </button>
+              </div>
+            </div>
+          </li>
+          <li class="kartu">
+            <div class="kartu-rak">
+              <div class="poster">
+                <img
+                  src="assets/poster/p2-lomba.svg"
+                  alt=""
+                  width="300"
+                  height="400"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="kartu-info">
+              <h3 class="kartu-judul">
+                <a href="kegiatan-detail.html">Lomba Desain Poster Digital</a>
+              </h3>
+              <p class="kartu-meta">Sen, 12 Jan 2027, 08.00</p>
+              <p class="kartu-meta">Lab Multimedia</p>
+              <div class="kartu-baris">
+                <span class="badge badge-dibuka">Dibuka</span
+                ><button
+                  type="button"
+                  class="fav kartu-fav"
+                  aria-pressed="false"
+                  aria-label="Simpan Lomba Desain Poster Digital"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"
+                    /></svg
+                  ><span data-teks>Simpan</span>
+                </button>
+              </div>
+            </div>
+          </li>
+          <li class="kartu">
+            <div class="kartu-rak">
+              <div class="poster">
+                <img
+                  src="assets/poster/p3-workshop.svg"
+                  alt=""
+                  width="300"
+                  height="400"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="kartu-info">
+              <h3 class="kartu-judul">
+                <a href="kegiatan-detail.html">Workshop Dasar Basis Data</a>
+              </h3>
+              <p class="kartu-meta">Rab, 14 Jan 2027, 13.00</p>
+              <p class="kartu-meta">Lab Komputer 2</p>
+              <div class="kartu-baris">
+                <span class="badge badge-penuh">Penuh</span
+                ><button
+                  type="button"
+                  class="fav kartu-fav"
+                  aria-pressed="false"
+                  aria-label="Simpan Workshop Dasar Basis Data"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"
+                    /></svg
+                  ><span data-teks>Simpan</span>
+                </button>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </section>
 
-<section class="spesimen" aria-labelledby="s-form"><h2 id="s-form">5. Formulir</h2>
-<form class="wadah-form" data-validasi action="#"><div class="field"><label for="x-email">Email <span class="wajib">(wajib)</span></label><span class="petunjuk" id="h-x">Coba isi teks salah, lalu pindah kolom.</span><input id="x-email" type="email" required data-error="e-x" aria-describedby="h-x"><span id="e-x" class="galat">Isi email dengan format nama@contoh.ac.id.</span></div><button class="btn" type="submit">Kirim</button></form></section>
+      <section class="spesimen" aria-labelledby="s-form">
+        <h2 id="s-form">5. Formulir</h2>
+        <form class="wadah-form" data-validasi action="#">
+          <div class="field">
+            <label for="x-email">Email <span class="wajib">(wajib)</span></label
+            ><span class="petunjuk" id="h-x"
+              >Coba isi teks salah, lalu pindah kolom.</span
+            ><input
+              id="x-email"
+              type="email"
+              required
+              data-error="e-x"
+              aria-describedby="h-x"
+            /><span id="e-x" class="galat"
+              >Isi email dengan format nama@contoh.ac.id.</span
+            >
+          </div>
+          <button class="btn" type="submit">Kirim</button>
+        </form>
+      </section>
 
-<section class="spesimen" aria-labelledby="s-halaman"><h2 id="s-halaman">6. Halaman contoh</h2>
-<h3>Mahasiswa (navbar atas)</h3><ul><li><a href="kegiatan.html">Daftar kegiatan</a></li><li><a href="kegiatan-detail.html">Detail kegiatan</a></li><li><a href="kegiatan-saya.html">Kegiatan Saya (tab, sertifikat)</a></li><li><a href="login.html">Masuk</a> dan <a href="daftar.html">Daftar</a></li></ul>
-<h3>Staf (sidebar kiri)</h3><ul><li><a href="staf-dashboard.html">Ringkasan</a></li><li><a href="staf-kegiatan.html">Tabel kegiatan, dialog hapus</a></li><li><a href="staf-kegiatan-form.html">Form kegiatan, unggah poster</a></li><li><a href="staf-pendaftar.html">Pendaftar, tandai hadir</a></li></ul>
-<h3>Lainnya</h3><ul><li><a href="status.html">Peringatan, keadaan kosong, 403 dan 404</a></li></ul></section>
-</main>
-<footer class="footer">
-  <div class="wadah"><p>Portal Kegiatan Kampus. Tugas Pemrograman Framework, STMIK Palangka Raya.</p></div>
-</footer>
+      <section class="spesimen" aria-labelledby="s-halaman">
+        <h2 id="s-halaman">6. Halaman contoh</h2>
+        <h3>Mahasiswa (navbar atas)</h3>
+        <ul>
+          <li><a href="kegiatan.html">Daftar kegiatan</a></li>
+          <li><a href="kegiatan-detail.html">Detail kegiatan</a></li>
+          <li>
+            <a href="kegiatan-saya.html">Kegiatan Saya (tab, sertifikat)</a>
+          </li>
+          <li>
+            <a href="login.html">Masuk</a> dan <a href="daftar.html">Daftar</a>
+          </li>
+        </ul>
+        <h3>Staf (sidebar kiri)</h3>
+        <ul>
+          <li><a href="staf-dashboard.html">Ringkasan</a></li>
+          <li><a href="staf-kegiatan.html">Tabel kegiatan, dialog hapus</a></li>
+          <li>
+            <a href="staf-kegiatan-form.html">Form kegiatan, unggah poster</a>
+          </li>
+          <li><a href="staf-pendaftar.html">Pendaftar, tandai hadir</a></li>
+        </ul>
+        <h3>Lainnya</h3>
+        <ul>
+          <li>
+            <a href="status.html">Peringatan, keadaan kosong, 403 dan 404</a>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wadah">
+        <p>
+          Portal Kegiatan Kampus. Tugas Pemrograman Framework, STMIK Palangka
+          Raya.
+        </p>
+      </div>
+    </footer>
 
-<script src="portal.js" defer></script>
-</body>
+    <script src="portal.js" defer></script>
+  </body>
 </html>
