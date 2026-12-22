@@ -1,11 +1,11 @@
 <!doctype html>
-<<<<<<< HEAD
 <html lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kiblat desain | Portal Kegiatan Kampus</title>
 <meta name="description" content="Kiblat desain Portal Kegiatan Kampus">
+<script>try{var t=localStorage.getItem("portal-tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="portal.css">
 </head>
 <body>
@@ -15,6 +15,7 @@
     <a class="merek" href="kegiatan.html"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</a>
     <nav aria-label="Menu utama" data-nav><ul class="nav-links"><li><a href="kegiatan.html">Kegiatan</a></li><li><a href="kegiatan-saya.html">Kegiatan Saya</a></li><li><a href="status.html">Bantuan</a></li></ul></nav>
     <div class="nav-aksi"><span class="teks-kecil">Peserta Contoh</span><a class="btn btn-di-navy btn-kecil" href="login.html">Keluar</a></div>
+    <button type="button" class="ikon-btn tema-btn" data-tema aria-pressed="false" aria-label="Mode gelap" title="Mode gelap"><svg class="ikon ikon-bulan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ikon ikon-matahari" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
     <button type="button" class="hamburger" data-drawer-open aria-label="Buka menu"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </header>
@@ -29,6 +30,16 @@
 <div class="swatch"><div class="swatch-warna" style="background:#B83B5E;color:#F3EBDC">Rose</div><div class="swatch-teks"><p><code>#B83B5E</code></p><p>10%. Hanya elemen yang bisa diklik.</p></div></div>
 </div>
 <p class="muted" style="margin-block-start:var(--s4)">Kontras (dihitung): navy di cream kusam 11,29:1, navy di cream kartu 12,03:1, cream kartu di rose 4,63:1, rose di cream kusam 4,35:1 (karena itu rose tidak dipakai sebagai teks kecil).</p></section>
+
+<section class="spesimen" aria-labelledby="s-gelap"><h2 id="s-gelap">Mode terang dan gelap</h2>
+<p>Portal mengikuti pengaturan sistem pengguna. Tombol bulan di header memaksa salah satu mode dan pilihannya diingat di peramban. Navy, cream, dan rose tetap jadi identitas: di mode gelap, cream berpindah dari latar ke teks dan garis rak.</p>
+<div class="swatch-grid">
+<div class="swatch"><div class="swatch-warna" style="background:#111A2E;color:#EDE4D3">Latar gelap</div><div class="swatch-teks"><p><code>#111A2E</code></p><p>Latar halaman.</p></div></div>
+<div class="swatch"><div class="swatch-warna" style="background:#1A2540;color:#EDE4D3">Kartu gelap</div><div class="swatch-teks"><p><code>#1A2540</code></p><p>Kartu, panel, input.</p></div></div>
+<div class="swatch"><div class="swatch-warna" style="background:#0A1020;color:#F3EBDC">Navy gelap</div><div class="swatch-teks"><p><code>#0A1020</code></p><p>Navbar, sidebar, footer, header tabel.</p></div></div>
+<div class="swatch"><div class="swatch-warna" style="background:#EDE4D3;color:#111A2E">Teks (ink)</div><div class="swatch-teks"><p><code>#EDE4D3</code></p><p>Teks, garis, garis rak.</p></div></div>
+</div>
+<p class="muted" style="margin-block-start:var(--s4)">Rose tetap <code>#B83B5E</code> di dua mode, hanya untuk elemen yang bisa diklik.</p></section>
 
 <section class="spesimen" aria-labelledby="s-tipe"><h2 id="s-tipe">2. Tipografi</h2>
 <h1>Judul 1, Literata</h1><h2>Judul 2, Literata</h2><h3>Judul 3, Literata</h3>
@@ -78,144 +89,5 @@
 </footer>
 
 <script src="portal.js" defer></script>
-=======
-<html lang="id" data-theme="light">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#182B42">
-  <title>Campus OS — Portal Kampus</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="app">
-    <aside class="sidebar">
-      <a class="brand" href="#dashboard"><span class="brand-symbol">C</span><span>campus<span class="brand-light">OS</span></span></a>
-      <div class="workspace-label">WORKSPACE</div>
-      <div class="user-mini">
-        <div class="avatar">JD</div>
-        <div><strong>John Doe</strong><small>Mahasiswa · TI 2024</small></div>
-        <span class="status-dot"></span>
-      </div>
-
-      <div class="nav-label">MENU UTAMA</div>
-      <nav class="side-nav">
-        <a class="nav-item selected" href="#dashboard"><span class="nav-icon">⌂</span>Dashboard</a>
-        <a class="nav-item" href="#akademik"><span class="nav-icon">▤</span>Akademik</a>
-        <a class="nav-item" href="#jadwal"><span class="nav-icon">▦</span>Jadwal kuliah</a>
-        <a class="nav-item" href="#pengumuman"><span class="nav-icon">◉</span>Pengumuman<span class="nav-count">3</span></a>
-        <a class="nav-item" href="#kegiatan"><span class="nav-icon">✳</span>Kegiatan kampus</a>
-        <a class="nav-item" href="#dokumen"><span class="nav-icon">▧</span>Dokumen</a>
-      </nav>
-
-      <div class="nav-label management-label">AKUN & PREFERENSI</div>
-      <nav class="side-nav">
-        <a class="nav-item" href="#profil"><span class="nav-icon">◎</span>Profil saya</a>
-        <a class="nav-item" href="#bantuan"><span class="nav-icon">?</span>Pusat bantuan</a>
-        <button class="nav-item theme-nav" id="themeToggleSide" type="button"><span class="nav-icon">◐</span><span id="sideThemeText">Mode gelap</span></button>
-      </nav>
-      <div class="sidebar-bottom">
-        <div class="help-card"><span class="help-spark">✳</span><strong>Butuh bantuan?</strong><p>Temukan panduan penggunaan portal kampus.</p><a href="#bantuan">Buka pusat bantuan ↗</a></div>
-        <div class="sidebar-foot">CAMPUS OS <span>•</span> V 1.0</div>
-      </div>
-    </aside>
-
-    <main class="main-content" id="dashboard">
-      <header class="topbar">
-        <div class="breadcrumb"><span>Workspace</span><b>/</b> Dashboard</div>
-        <div class="top-actions">
-          <button class="icon-button theme-button" id="themeToggle" type="button" aria-label="Ganti tema" title="Ganti tema"><span id="themeIcon">☾</span></button>
-          <button class="icon-button notification-button" aria-label="Notifikasi">♧<i></i></button>
-          <div class="top-divider"></div>
-          <div class="top-user"><div class="avatar small-avatar">JD</div><div><strong>John Doe</strong><small>Mahasiswa</small></div><span class="down-caret">⌄</span></div>
-        </div>
-      </header>
-
-      <div class="content-wrap">
-        <section class="welcome-row">
-          <div>
-            <div class="date-line"><span class="date-dot"></span> SENIN, 21 DESEMBER 2026</div>
-            <h1>Selamat malam, John <span class="wave">✳</span></h1>
-            <p>Siap melanjutkan hal baik hari ini? Ini ringkasan aktivitas kampusmu.</p>
-          </div>
-          <a class="outline-button" href="#profil"><span>◎</span> Lihat profil</a>
-        </section>
-
-        <section class="stats-grid" id="akademik">
-          <article class="stat-card stat-primary">
-            <div class="stat-top"><span>IPK SAAT INI</span><span class="stat-icon">✦</span></div>
-            <div class="stat-value">3.82<span class="stat-unit">/ 4.00</span></div>
-            <div class="stat-foot"><span class="trend-up">↗ 0.12</span> dari semester lalu</div>
-            <div class="stat-decoration"></div>
-          </article>
-          <article class="stat-card">
-            <div class="stat-top"><span>SKS DITEMPUH</span><span class="stat-icon soft-icon">▤</span></div>
-            <div class="stat-value">92<span class="stat-unit"> SKS</span></div>
-            <div class="progress-track"><span style="width:68%"></span></div>
-            <div class="stat-foot">Dari target 144 SKS</div>
-          </article>
-          <article class="stat-card">
-            <div class="stat-top"><span>KEHADIRAN</span><span class="stat-icon soft-icon">◷</span></div>
-            <div class="stat-value">94<span class="stat-unit">%</span></div>
-            <div class="progress-track rose-progress"><span style="width:94%"></span></div>
-            <div class="stat-foot">Tetap jaga konsistensimu</div>
-          </article>
-          <article class="stat-card">
-            <div class="stat-top"><span>TUGAS AKTIF</span><span class="stat-icon soft-icon">✓</span></div>
-            <div class="stat-value">04<span class="stat-unit"> tugas</span></div>
-            <div class="stat-foot"><span class="deadline-dot"></span> 2 mendekati tenggat</div>
-          </article>
-        </section>
-
-        <section class="dashboard-grid">
-          <div class="panel schedule-panel" id="jadwal">
-            <div class="panel-heading"><div><span class="section-kicker">YOUR ROUTINE</span><h2>Jadwal hari ini</h2></div><a href="#jadwal-lengkap">Lihat jadwal ↗</a></div>
-            <div class="schedule-date"><span class="date-box">21</span><div><strong>Senin</strong><small>Desember 2026</small></div><span class="today-pill">HARI INI</span></div>
-            <div class="timeline">
-              <div class="time">08:00</div><div class="time-line"><i></i></div>
-              <div class="class-card"><div class="class-color color-rose"></div><div class="class-info"><strong>Rekayasa Perangkat Lunak</strong><small>Ruang 204 · Pak Andi Pratama, M.Kom.</small></div><span class="class-time">08:00 – 09:40</span></div>
-              <div class="time">10:00</div><div class="time-line"><i></i></div>
-              <div class="class-card"><div class="class-color color-blue"></div><div class="class-info"><strong>Interaksi Manusia dan Komputer</strong><small>Lab Komputer 2 · Bu Rina, M.Kom.</small></div><span class="class-time">10:00 – 11:40</span></div>
-              <div class="time">13:00</div><div class="time-line"><i></i></div>
-              <div class="class-card muted-class"><div class="class-color color-gold"></div><div class="class-info"><strong>Basis Data Lanjut</strong><small>Ruang 301 · Pak Dimas, M.Kom.</small></div><span class="class-time">13:00 – 14:40</span></div>
-            </div>
-          </div>
-
-          <div class="right-column">
-            <section class="panel announcement-panel" id="pengumuman">
-              <div class="panel-heading"><div><span class="section-kicker">STAY UPDATED</span><h2>Pengumuman</h2></div><a href="#semua-pengumuman">Semua ↗</a></div>
-              <a class="announcement-item" href="#pengumuman-1"><span class="announcement-mark mark-rose">!</span><span class="announcement-copy"><strong>Pengisian KRS semester genap</strong><small>Akademik · 2 jam yang lalu</small></span><span class="item-arrow">↗</span></a>
-              <a class="announcement-item" href="#pengumuman-2"><span class="announcement-mark mark-blue">▣</span><span class="announcement-copy"><strong>Perubahan jadwal ujian akhir</strong><small>Program Studi · Kemarin</small></span><span class="item-arrow">↗</span></a>
-              <a class="announcement-item" href="#pengumuman-3"><span class="announcement-mark mark-gold">✳</span><span class="announcement-copy"><strong>Beasiswa prestasi mahasiswa</strong><small>Kemahasiswaan · 18 Des</small></span><span class="item-arrow">↗</span></a>
-            </section>
-            <section class="panel deadline-panel">
-              <div class="panel-heading"><div><span class="section-kicker">DON'T FORGET</span><h2>Tenggat terdekat</h2></div><span class="mini-calendar">▦</span></div>
-              <div class="deadline-row"><div class="deadline-date"><b>23</b><small>DES</small></div><div><strong>Proyek UI/UX</strong><small>Interaksi Manusia dan Komputer</small></div><span class="deadline-tag">2 HARI</span></div>
-              <div class="deadline-row"><div class="deadline-date"><b>26</b><small>DES</small></div><div><strong>Laporan praktikum</strong><small>Rekayasa Perangkat Lunak</small></div><span class="deadline-tag calm-tag">5 HARI</span></div>
-            </section>
-          </div>
-        </section>
-
-        <section class="campus-section" id="kegiatan">
-          <div class="panel-heading campus-heading"><div><span class="section-kicker">CAMPUS HIGHLIGHTS</span><h2>Jelajahi kampusmu</h2><p>Informasi dan kesempatan yang sayang untuk dilewatkan.</p></div><a href="#semua-kegiatan">Lihat semua ↗</a></div>
-          <div class="poster-grid">
-            <a class="poster poster-event" href="#agenda"><div class="poster-top"><span>01 / EVENT</span><span>↗</span></div><div class="poster-art event-art"><span class="art-mini">SAVE THE DATE</span><strong>CREATE<br>YOUR<br>FUTURE.</strong><i>✳</i></div><div class="poster-info"><span class="poster-tag">ACARA KAMPUS</span><h3>Campus Creative Day</h3><p>Ruang untuk ide, karya, dan kolaborasi baru.</p></div></a>
-            <a class="poster poster-scholar" href="#beasiswa"><div class="poster-top"><span>02 / OPPORTUNITY</span><span>↗</span></div><div class="poster-art scholar-art"><span class="orbit"></span><strong>GROW<br>FURTHER.</strong><small>YOUR NEXT CHAPTER STARTS HERE</small></div><div class="poster-info"><span class="poster-tag">BEASISWA</span><h3>Kesempatan berkembang</h3><p>Temukan peluang beasiswa untuk mahasiswa.</p></div></a>
-            <a class="poster poster-community" href="#komunitas"><div class="poster-top"><span>03 / COMMUNITY</span><span>↗</span></div><div class="poster-art community-art"><span>FIND<br>YOUR<br>PEOPLE.</span><i>✳</i></div><div class="poster-info"><span class="poster-tag">KOMUNITAS</span><h3>Temukan lingkaranmu</h3><p>Kenali UKM dan komunitas mahasiswa.</p></div></a>
-            <a class="poster poster-notice" href="#informasi"><div class="poster-top"><span>04 / NOTICE</span><span>↗</span></div><div class="poster-art notice-art"><small>A LITTLE REMINDER</small><strong>HEY,<br>STUDENT!</strong><i>DON'T MISS IT ↗</i></div><div class="poster-info"><span class="poster-tag">PENGUMUMAN</span><h3>Informasi penting</h3><p>Update akademik dan kabar resmi kampus.</p></div></a>
-            <a class="poster poster-award" href="#prestasi"><div class="poster-top"><span>05 / ACHIEVEMENT</span><span>↗</span></div><div class="poster-art award-art"><span>✳</span><strong>01</strong><small>SMALL STEPS.<br>BIG IMPACT.</small></div><div class="poster-info"><span class="poster-tag">PRESTASI</span><h3>Cerita inspiratif</h3><p>Rayakan pencapaian mahasiswa.</p></div></a>
-            <a class="poster poster-calendar" href="#kalender"><div class="poster-top"><span>06 / CALENDAR</span><span>↗</span></div><div class="poster-art calendar-art"><div><small>JANUARY</small><strong>27</strong><small>WEDNESDAY</small></div><b>MARK<br>YOUR<br>DATE.</b></div><div class="poster-info"><span class="poster-tag">KALENDER</span><h3>Agenda kampus</h3><p>Jadwal kegiatan dan tanggal penting.</p></div></a>
-          </div>
-        </section>
-
-        <footer><span class="footer-brand">campusOS</span><span>Portal informasi dan layanan akademik kampus.</span><span>© 2026 CAMPUS OS</span></footer>
-      </div>
-    </main>
-  </div>
-  <script src="app.js"></script>
->>>>>>> ce846b8b9f7f7ac09032645591535253af78b0da
 </body>
 </html>
