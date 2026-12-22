@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kegiatan Saya | Portal Kegiatan Kampus</title>
+<meta name="description" content="Kiblat desain Portal Kegiatan Kampus">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Lewati ke konten</a>
+<header class="nav-top on-navy">
+  <div class="wadah">
+    <a class="merek" href="kegiatan.html"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</a>
+    <nav aria-label="Menu utama" data-nav><ul class="nav-links"><li><a href="kegiatan.html">Kegiatan</a></li><li><a href="kegiatan-saya.html" aria-current="page">Kegiatan Saya</a></li><li><a href="status.html">Bantuan</a></li></ul></nav>
+    <div class="nav-aksi"><span class="teks-kecil">Peserta Contoh</span><a class="btn btn-di-navy btn-kecil" href="login.html">Keluar</a></div>
+    <button type="button" class="hamburger" data-drawer-open aria-label="Buka menu"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="isi" class="wadah halaman">
+  <h1>Kegiatan saya</h1>
+  <div data-tabs>
+    <div class="tablist" role="tablist" aria-label="Isi Kegiatan Saya">
+      <button type="button" role="tab" id="t1" aria-selected="true" data-panel="p-daftar">Terdaftar</button>
+      <button type="button" role="tab" id="t2" aria-selected="false" tabindex="-1" data-panel="p-fav">Disimpan</button>
+      <button type="button" role="tab" id="t3" aria-selected="false" tabindex="-1" data-panel="p-sert">Sertifikat</button>
+    </div>
+    <div role="tabpanel" id="p-daftar" aria-labelledby="t1" tabindex="0"><div class="tabpanel-isi">
+      <div class="alert alert-ok" role="status"><div><strong>Pendaftaran berhasil</strong><p>Kamu terdaftar di Seminar Karier Teknologi.</p></div></div>
+      <div class="tabel-bungkus"><table><caption>Kegiatan yang kamu ikuti</caption>
+        <thead><tr><th scope="col">Kegiatan</th><th scope="col">Tanggal</th><th scope="col">Status</th><th scope="col">Aksi</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">Seminar Karier Teknologi</th><td data-label="Tanggal">10 Jan 2027</td><td data-label="Status"><span class="badge badge-dibuka">Dibuka</span></td><td data-label="Aksi"><div class="aksi-sel"><a class="btn btn-tenang btn-kecil" href="kegiatan-detail.html">Lihat</a><button type="button" class="btn btn-tenang btn-kecil" data-dialog="batal" data-nama="Seminar Karier Teknologi">Batalkan</button></div></td></tr>
+        <tr><th scope="row">Kunjungan Industri Perangkat Lunak</th><td data-label="Tanggal">6 Des 2026</td><td data-label="Status"><span class="badge badge-selesai">Selesai</span></td><td data-label="Aksi"><a class="btn btn-tenang btn-kecil" href="kegiatan-detail.html">Lihat</a></td></tr>
+        </tbody></table></div>
+    </div></div>
+    <div role="tabpanel" id="p-fav" aria-labelledby="t2" hidden><div class="tabpanel-isi">
+      <ul class="rak" aria-label="Kegiatan disimpan"><li class="kartu">
+  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p1-seminar.svg" alt="" width="300" height="400" loading="lazy"></div></div>
+  <div class="kartu-info">
+    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Seminar Karier Teknologi</a></h3>
+    <p class="kartu-meta">Sab, 10 Jan 2027, 09.00</p><p class="kartu-meta">Aula Utama</p>
+    <div class="kartu-baris"><span class="badge badge-dibuka">Dibuka</span><button type="button" class="fav kartu-fav" aria-pressed="true" aria-label="Simpan Seminar Karier Teknologi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Tersimpan</span></button></div>
+  </div>
+</li><li class="kartu">
+  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p2-lomba.svg" alt="" width="300" height="400" loading="lazy"></div></div>
+  <div class="kartu-info">
+    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Lomba Desain Poster Digital</a></h3>
+    <p class="kartu-meta">Sen, 12 Jan 2027, 08.00</p><p class="kartu-meta">Lab Multimedia</p>
+    <div class="kartu-baris"><span class="badge badge-dibuka">Dibuka</span><button type="button" class="fav kartu-fav" aria-pressed="true" aria-label="Simpan Lomba Desain Poster Digital"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Tersimpan</span></button></div>
+  </div>
+</li></ul>
+    </div></div>
+    <div role="tabpanel" id="p-sert" aria-labelledby="t3" hidden><div class="tabpanel-isi">
+      <article class="sertifikat"><div><h3>Kunjungan Industri Perangkat Lunak</h3><p class="muted">Terbit 8 Des 2026</p></div><a class="btn btn-kecil" href="#" download>Unduh PDF</a></article>
+      <p class="muted" style="margin-block-start:var(--s4)">Sertifikat terbit setelah panitia menandai kamu hadir.</p>
+    </div></div>
+  </div>
+  <dialog class="dialog" id="batal" aria-labelledby="batal-j">
+    <h2 id="batal-j">Batalkan pendaftaran?</h2>
+    <p>Kursi untuk <strong data-sasaran>kegiatan ini</strong> akan dilepas dan bisa dipakai peserta lain.</p>
+    <form method="dialog" class="dialog-aksi"><button class="btn btn-tenang" value="tidak" autofocus>Tidak jadi</button><button class="btn btn-bahaya" value="ya">Ya, batalkan</button></form>
+  </dialog>
+</main>
+<footer class="footer">
+  <div class="wadah"><p>Portal Kegiatan Kampus. Tugas Pemrograman Framework, STMIK Palangka Raya.</p></div>
+</footer>
+
+<script src="portal.js" defer></script>
+</body>
+</html>

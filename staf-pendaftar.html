@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pendaftar | Portal Kegiatan Kampus</title>
+<meta name="description" content="Kiblat desain Portal Kegiatan Kampus">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Lewati ke konten</a>
+<div class="app-staf on-navy-wrap">
+<header class="topbar-staf on-navy">
+  <button type="button" class="hamburger" data-drawer-open aria-label="Buka menu"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <span class="merek"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</span>
+</header>
+<aside class="sidebar on-navy" aria-label="Navigasi staf">
+  <a class="merek" href="staf-dashboard.html"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</a>
+  <nav aria-label="Menu staf" data-nav><ul><li><a href="staf-dashboard.html">Ringkasan</a></li><li><a href="staf-kegiatan.html">Kegiatan</a></li><li><a href="staf-pendaftar.html" aria-current="page">Pendaftar</a></li><li><a href="status.html">Bantuan</a></li></ul></nav>
+  <p class="sidebar-judul">Akun</p>
+  <ul><li><a href="login.html">Keluar</a></li></ul>
+</aside>
+<main id="isi" class="konten-staf"><div class="isi">
+<nav aria-label="Jejak halaman"><ol class="remah"><li><a href="staf-kegiatan.html">Kegiatan</a></li><li aria-current="page">Pendaftar</li></ol></nav>
+<div class="baris-sebar"><h1>Pendaftar: Seminar Karier Teknologi</h1><a class="btn btn-tenang" href="#">Ekspor CSV</a></div>
+<p class="muted">64 dari 100 kursi terisi. 41 dari 64 sudah ditandai hadir.</p>
+<div class="tabel-bungkus"><table><caption>Daftar pendaftar</caption>
+<thead><tr><th scope="col">Nama</th><th scope="col">NIM</th><th scope="col">Daftar pada</th><th scope="col">Kehadiran</th><th scope="col">Aksi</th></tr></thead>
+<tbody>
+<tr><th scope="row">Peserta Contoh 1</th><td data-label="NIM">2024000001</td><td data-label="Daftar pada">2 Jan 2027</td><td data-label="Kehadiran"><span class="badge badge-ok">Hadir</span></td><td data-label="Aksi"><button type="button" class="btn btn-tenang btn-kecil">Batalkan tanda hadir</button></td></tr>
+<tr><th scope="row">Peserta Contoh 2</th><td data-label="NIM">2024000002</td><td data-label="Daftar pada">2 Jan 2027</td><td data-label="Kehadiran"><span class="badge badge-warn">Belum hadir</span></td><td data-label="Aksi"><button type="button" class="btn btn-kecil">Tandai hadir</button></td></tr>
+<tr><th scope="row">Peserta Contoh 3</th><td data-label="NIM">2024000003</td><td data-label="Daftar pada">3 Jan 2027</td><td data-label="Kehadiran"><span class="badge badge-warn">Belum hadir</span></td><td data-label="Aksi"><button type="button" class="btn btn-kecil">Tandai hadir</button></td></tr>
+</tbody></table></div>
+</div></main>
+</div>
+
+<script src="portal.js" defer></script>
+</body>
+</html>

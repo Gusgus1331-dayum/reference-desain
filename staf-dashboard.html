@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ringkasan staf | Portal Kegiatan Kampus</title>
+<meta name="description" content="Kiblat desain Portal Kegiatan Kampus">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Lewati ke konten</a>
+<div class="app-staf on-navy-wrap">
+<header class="topbar-staf on-navy">
+  <button type="button" class="hamburger" data-drawer-open aria-label="Buka menu"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <span class="merek"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</span>
+</header>
+<aside class="sidebar on-navy" aria-label="Navigasi staf">
+  <a class="merek" href="staf-dashboard.html"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</a>
+  <nav aria-label="Menu staf" data-nav><ul><li><a href="staf-dashboard.html" aria-current="page">Ringkasan</a></li><li><a href="staf-kegiatan.html">Kegiatan</a></li><li><a href="staf-pendaftar.html">Pendaftar</a></li><li><a href="status.html">Bantuan</a></li></ul></nav>
+  <p class="sidebar-judul">Akun</p>
+  <ul><li><a href="login.html">Keluar</a></li></ul>
+</aside>
+<main id="isi" class="konten-staf"><div class="isi">
+<h1>Ringkasan</h1>
+<div class="statistik">
+  <div class="stat"><p class="stat-angka">12</p><p class="stat-label">Kegiatan aktif</p></div>
+  <div class="stat"><p class="stat-angka">248</p><p class="stat-label">Pendaftar bulan ini</p></div>
+  <div class="stat"><p class="stat-angka">3</p><p class="stat-label">Hampir penuh</p></div>
+  <div class="stat"><p class="stat-angka">86%</p><p class="stat-label">Kehadiran kegiatan selesai</p></div>
+</div>
+<div class="baris-sebar"><h2>Kegiatan terdekat</h2><a class="btn btn-kecil" href="staf-kegiatan-form.html"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Kegiatan baru</a></div>
+<div class="tabel-bungkus"><table><caption>Lima kegiatan berikutnya</caption>
+<thead><tr><th scope="col">Kegiatan</th><th scope="col">Tanggal</th><th scope="col" class="angka">Terisi</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><th scope="row">Seminar Karier Teknologi</th><td data-label="Tanggal">10 Jan 2027</td><td class="angka" data-label="Terisi">64/100</td><td data-label="Status"><span class="badge badge-dibuka">Dibuka</span></td></tr>
+<tr><th scope="row">Lomba Desain Poster Digital</th><td data-label="Tanggal">12 Jan 2027</td><td class="angka" data-label="Terisi">18/40</td><td data-label="Status"><span class="badge badge-dibuka">Dibuka</span></td></tr>
+<tr><th scope="row">Workshop Dasar Basis Data</th><td data-label="Tanggal">14 Jan 2027</td><td class="angka" data-label="Terisi">30/30</td><td data-label="Status"><span class="badge badge-penuh">Penuh</span></td></tr>
+</tbody></table></div>
+</div></main>
+</div>
+
+<script src="portal.js" defer></script>
+</body>
+</html>

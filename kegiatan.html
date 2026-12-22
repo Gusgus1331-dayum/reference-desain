@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kegiatan | Portal Kegiatan Kampus</title>
+<meta name="description" content="Kiblat desain Portal Kegiatan Kampus">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Lewati ke konten</a>
+<header class="nav-top on-navy">
+  <div class="wadah">
+    <a class="merek" href="kegiatan.html"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</a>
+    <nav aria-label="Menu utama" data-nav><ul class="nav-links"><li><a href="kegiatan.html" aria-current="page">Kegiatan</a></li><li><a href="kegiatan-saya.html">Kegiatan Saya</a></li><li><a href="status.html">Bantuan</a></li></ul></nav>
+    <div class="nav-aksi"><span class="teks-kecil">Peserta Contoh</span><a class="btn btn-di-navy btn-kecil" href="login.html">Keluar</a></div>
+    <button type="button" class="hamburger" data-drawer-open aria-label="Buka menu"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="isi" class="wadah halaman">
+  <div class="hero"><h1>Kegiatan kampus</h1><p>Seminar, lomba, dan pelatihan yang sedang dibuka. Pilih satu, daftar, dan simpan sertifikatnya.</p></div>
+  <form class="filter" role="search" aria-label="Cari kegiatan">
+    <div class="field"><label for="q">Cari</label><input id="q" type="search" placeholder="Judul kegiatan"></div>
+    <div class="field"><label for="kat">Kategori</label><select id="kat"><option>Semua</option><option>Seminar</option><option>Lomba</option><option>Pelatihan</option></select></div>
+    <div class="field"><label for="st">Status</label><select id="st"><option>Semua</option><option>Dibuka</option><option>Penuh</option><option>Selesai</option></select></div>
+    <button class="btn" type="submit">Terapkan</button>
+  </form>
+  <ul class="rak" aria-label="Daftar kegiatan">
+<li class="kartu">
+  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p1-seminar.svg" alt="" width="300" height="400" loading="lazy"></div></div>
+  <div class="kartu-info">
+    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Seminar Karier Teknologi</a></h3>
+    <p class="kartu-meta">Sab, 10 Jan 2027, 09.00</p><p class="kartu-meta">Aula Utama</p>
+    <div class="kartu-baris"><span class="badge badge-dibuka">Dibuka</span><button type="button" class="fav kartu-fav" aria-pressed="true" aria-label="Simpan Seminar Karier Teknologi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Tersimpan</span></button></div>
+  </div>
+</li>
+<li class="kartu">
+  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p2-lomba.svg" alt="" width="300" height="400" loading="lazy"></div></div>
+  <div class="kartu-info">
+    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Lomba Desain Poster Digital</a></h3>
+    <p class="kartu-meta">Sen, 12 Jan 2027, 08.00</p><p class="kartu-meta">Lab Multimedia</p>
+    <div class="kartu-baris"><span class="badge badge-dibuka">Dibuka</span><button type="button" class="fav kartu-fav" aria-pressed="false" aria-label="Simpan Lomba Desain Poster Digital"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Simpan</span></button></div>
+  </div>
+</li>
+<li class="kartu">
+  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p3-workshop.svg" alt="" width="300" height="400" loading="lazy"></div></div>
+  <div class="kartu-info">
+    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Workshop Dasar Basis Data</a></h3>
+    <p class="kartu-meta">Rab, 14 Jan 2027, 13.00</p><p class="kartu-meta">Lab Komputer 2</p>
+    <div class="kartu-baris"><span class="badge badge-penuh">Penuh</span><button type="button" class="fav kartu-fav" aria-pressed="false" aria-label="Simpan Workshop Dasar Basis Data"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Simpan</span></button></div>
+  </div>
+</li>
+<li class="kartu">
+  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p4-pelatihan.svg" alt="" width="300" height="400" loading="lazy"></div></div>
+  <div class="kartu-info">
+    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Pelatihan Kepemimpinan Mahasiswa</a></h3>
+    <p class="kartu-meta">Jum, 16 Jan 2027, 08.00</p><p class="kartu-meta">Ruang Seminar</p>
+    <div class="kartu-baris"><span class="badge badge-ditutup">Ditutup</span><button type="button" class="fav kartu-fav" aria-pressed="false" aria-label="Simpan Pelatihan Kepemimpinan Mahasiswa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Simpan</span></button></div>
+  </div>
+</li>
+<li class="kartu">
+  <div class="kartu-rak"><div class="poster"><img src="assets/poster/p5-kunjungan.svg" alt="" width="300" height="400" loading="lazy"></div></div>
+  <div class="kartu-info">
+    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Kunjungan Industri Perangkat Lunak</a></h3>
+    <p class="kartu-meta">Sab, 6 Des 2026, 07.00</p><p class="kartu-meta">Berangkat dari kampus</p>
+    <div class="kartu-baris"><span class="badge badge-selesai">Selesai</span><button type="button" class="fav kartu-fav" aria-pressed="false" aria-label="Simpan Kunjungan Industri Perangkat Lunak"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Simpan</span></button></div>
+  </div>
+</li>
+<li class="kartu">
+  <div class="kartu-rak"><div class="poster"><img src="assets/poster/placeholder.svg" alt="" width="300" height="400" loading="lazy"></div></div>
+  <div class="kartu-info">
+    <h3 class="kartu-judul"><a href="kegiatan-detail.html">Diskusi Panel Kewirausahaan</a></h3>
+    <p class="kartu-meta">Sel, 20 Jan 2027, 10.00</p><p class="kartu-meta">Ruang Rapat</p>
+    <div class="kartu-baris"><span class="badge badge-dibuka">Dibuka</span><button type="button" class="fav kartu-fav" aria-pressed="false" aria-label="Simpan Diskusi Panel Kewirausahaan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-teks>Simpan</span></button></div>
+  </div>
+</li>
+</ul>
+  <nav aria-label="Halaman daftar"><ul class="paginasi">
+<li><span class="mati" aria-disabled="true">Sebelumnya</span></li><li><a href="kegiatan.html" aria-current="page">1</a></li><li><a href="kegiatan.html">2</a></li><li><a href="kegiatan.html">3</a></li><li><a href="kegiatan.html">Berikutnya</a></li></ul></nav>
+</main>
+<footer class="footer">
+  <div class="wadah"><p>Portal Kegiatan Kampus. Tugas Pemrograman Framework, STMIK Palangka Raya.</p></div>
+</footer>
+
+<script src="portal.js" defer></script>
+</body>
+</html>

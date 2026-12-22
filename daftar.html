@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daftar akun | Portal Kegiatan Kampus</title>
+<meta name="description" content="Kiblat desain Portal Kegiatan Kampus">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Lewati ke konten</a>
+<header class="nav-top on-navy">
+  <div class="wadah">
+    <a class="merek" href="kegiatan.html"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18M6 20V8l4-3v15M14 20V4l4 2v14"/></svg> Portal Kegiatan</a>
+    <nav aria-label="Menu utama" data-nav><ul class="nav-links"><li><a href="kegiatan.html">Kegiatan</a></li><li><a href="login.html">Masuk</a></li><li><a href="daftar.html">Daftar</a></li></ul></nav>
+    <div class="nav-aksi"><a class="btn btn-di-navy btn-kecil" href="login.html">Masuk</a><a class="btn btn-kecil" href="daftar.html">Daftar</a></div>
+    <button type="button" class="hamburger" data-drawer-open aria-label="Buka menu"><svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main id="isi" class="auth wadah-sempit">
+  <div class="kartu-umum">
+    <h1>Buat akun</h1>
+    <form data-validasi action="#" method="post">
+      <div class="field"><label for="nama">Nama lengkap</label><input id="nama" name="nama" autocomplete="name" required data-error="e-nama"><span id="e-nama" class="galat">Nama tidak boleh kosong.</span></div>
+      <div class="field"><label for="nim">NIM</label><span class="petunjuk" id="h-nim">Angka saja, tanpa spasi.</span><input id="nim" name="nim" inputmode="numeric" pattern="[0-9]{6,12}" required data-error="e-nim" aria-describedby="h-nim"><span id="e-nim" class="galat">NIM berisi 6 sampai 12 angka.</span></div>
+      <div class="field"><label for="email2">Email kampus</label><input id="email2" name="email" type="email" autocomplete="email" required data-error="e-email2"><span id="e-email2" class="galat">Isi email dengan format nama@contoh.ac.id.</span></div>
+      <div class="field"><label for="sandi2">Kata sandi</label><span class="petunjuk" id="h-sandi">Minimal 8 karakter.</span><input id="sandi2" name="sandi" type="password" autocomplete="new-password" required minlength="8" data-error="e-sandi2" aria-describedby="h-sandi"><span id="e-sandi2" class="galat">Kata sandi minimal 8 karakter.</span></div>
+      <button class="btn btn-penuh" type="submit">Buat akun</button>
+    </form>
+    <p style="margin-block-start:var(--s4)">Sudah punya akun? <a href="login.html">Masuk</a></p>
+  </div>
+</main>
+
+<script src="portal.js" defer></script>
+</body>
+</html>
