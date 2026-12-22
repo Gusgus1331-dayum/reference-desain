@@ -1,6 +1,6 @@
 # desain.md: Kiblat Desain Portal Kegiatan Kampus
 
-Versi 1.0 | Referensi tampilan untuk seluruh halaman portal (CodeIgniter 4)
+Versi 1.1 (menambah mode terang dan gelap) | Referensi tampilan untuk seluruh halaman portal (CodeIgniter 4)
 Sumber kebenaran visual: `portal.css` dan `index.html` di paket ini. Dokumen ini menjelaskan cara memakainya.
 
 ## 0. Cara pakai
@@ -15,7 +15,7 @@ Isi paket:
 | Berkas | Fungsi |
 |---|---|
 | `portal.css` | Seluruh gaya. Tanpa framework. |
-| `portal.js` | JS minimal: drawer menu, favorit, tab, dialog, galat form. |
+| `portal.js` | JS minimal: tema terang/gelap, drawer menu, favorit, tab, dialog, galat form. |
 | `fonts/literata-latin-wght-normal.woff2` | Font judul (lisensi SIL OFL 1.1), lokal tanpa CDN. |
 | `assets/poster/*.svg` | Poster contoh dan placeholder berpalet. Gambar asli dibuat sendiri, bukan hasil unduhan. |
 | `*.html` | Halaman referensi (10 halaman). Datanya fiktif, nama peserta memakai "Peserta Contoh n". |
@@ -28,6 +28,7 @@ Isi paket:
 4. **Status dibaca lewat teks.** Warna dan bentuk garis hanya penguat.
 5. **HP dulu.** Rancang di 360 px, lalu lebarkan ke 768 dan 1280.
 6. **Satu mekanisme untuk tiap hal.** Satu tombol, satu badge, satu tabel, satu dialog.
+7. **Dua mode, satu identitas.** Mode terang dan gelap memakai komponen yang sama. Beda hanya nilai token.
 
 ## 2. Warna (PRD K-17, 60/30/10)
 
@@ -57,7 +58,50 @@ Kontras dihitung dengan skrip (rumus WCAG 2.x), bukan perkiraan:
 
 Catatan perubahan dari usulan awal: peringatan `#9A6B1E` hanya 3,70:1 di cream kusam sehingga gagal. Diganti `#6F4E0F`.
 
-Larangan: `#FFFFFF` untuk area besar, rose sebagai teks kecil di atas cream, gradasi, mode gelap (di luar lingkup PRD).
+### 2a. Token semantik (wajib dipakai, jangan hex langsung)
+
+Nama token menyatakan **peran**, bukan warna, supaya dua mode bisa bertukar nilai.
+
+| Token | Peran | Terang | Gelap |
+|---|---|---|---|
+| `--cream` | Latar halaman | `#EDE4D3` | `#111A2E` |
+| `--cream-card` | Kartu, panel, input | `#F3EBDC` | `#1A2540` |
+| `--navy` | Permukaan gelap tetap: navbar, sidebar, footer, header tabel | `#1B2A49` | `#0A1020` |
+| `--ink` | Teks, garis, ikon, garis rak di atas latar halaman | `#1B2A49` | `#EDE4D3` |
+| `--on-navy` | Teks di atas navy, rose, dan merah (selalu terang) | `#F3EBDC` | `#F3EBDC` |
+| `--ink-muted` | Teks sekunder | `#4A5670` | `#B4BCCB` |
+| `--rose`, `--rose-hover` | Elemen yang bisa diklik | `#B83B5E`, `#9E2F4E` | sama |
+| `--ok`, `--warn`, `--bad` | Teks dan garis status | `#2E6A57`, `#6F4E0F`, `#A3322F` | `#6FBF9F`, `#E3B565`, `#F2928C` |
+| `--bad-fill` | Isi tombol hapus | `#A3322F` | `#A3322F` |
+
+Aturan pilih token: teks dan garis di atas latar halaman atau kartu memakai `--ink`. Permukaan gelap memakai `--navy` dengan teks `--on-navy`. Jangan memakai `--navy` untuk teks di atas latar halaman, karena di mode gelap ia menjadi hampir hitam.
+
+### 2b. Kontras mode gelap (dihitung)
+
+| Pasangan | Rasio |
+|---|---|
+| `--ink` di latar / kartu | 13,74:1 / 12,03:1 |
+| `--ink-muted` di latar / kartu | 9,08:1 / 7,95:1 |
+| `--ok` di latar / kartu | 7,95:1 / 6,96:1 |
+| `--warn` di latar / kartu | 9,14:1 / 8,00:1 |
+| `--bad` di latar / kartu | 7,65:1 / 6,70:1 |
+| `--on-navy` di navy gelap | 16,00:1 |
+| Teks tombol rose (`--on-navy` di rose) | 4,63:1 (sama dengan mode terang) |
+| Teks tombol hapus (`--on-navy` di `--bad-fill`) | 5,80:1 |
+
+Catatan: tombol rose di atas kartu gelap hanya 2,77:1 terhadap latar kartunya (di atas latar halaman 3,16:1). Tombol tetap dikenali dari label teksnya yang berkontras 4,63:1, tetapi batas tombol tidak setegas di mode terang.
+
+Audit otomatis (Chromium, 10 halaman + index, tab terbuka semua, kedua mode, lebar 1280 px): 0 teks di bawah 4,5:1 (3:1 untuk teks besar). Skrip sanity memastikan audit memang menangkap teks rose kecil (4,35:1).
+
+### 2c. Cara kerja pergantian mode
+
+- Tanpa pilihan tersimpan, portal mengikuti `prefers-color-scheme` sistem.
+- Tombol bulan/matahari (`[data-tema]`, `aria-pressed`) memaksa terang atau gelap lewat `data-theme` di `<html>`. Label tombol tetap "Mode gelap", status dibaca dari `aria-pressed`.
+- Pilihan disimpan di `localStorage` (kunci `portal-tema`) dibungkus `try/catch`. Skrip kecil di `<head>` memasang tema sebelum halaman digambar agar tidak berkedip.
+- Letak tombol: ikon di header (mahasiswa, tamu, topbar staf di HP), teks "Mode gelap" di sidebar staf.
+- Poster berpalet tetap sama di dua mode. Garis tipis tambahan memisahkan poster dari latar gelap. Garis rak berubah jadi cream di mode gelap.
+- `color-scheme` diatur per mode agar kontrol bawaan browser (select, scrollbar, tanggal) ikut gelap.
+- Di CI4: letakkan skrip inisialisasi di layout `<head>`. Pilihan tema cukup di sisi klien, tidak masuk database.
 
 ## 3. Tipografi
 
@@ -202,7 +246,8 @@ Halaman Fase 3 (di luar contoh) mengikuti pola tabel staf + form.
 ## 9. Larangan ringkas
 
 - Menambah framework CSS (AdminLTE, Bootstrap, Tailwind) atau CDN eksternal.
-- Warna di luar token. Rose untuk teks kecil. Gradasi. `#FFFFFF` area besar.
+- Warna di luar token atau hex langsung di CSS komponen. Rose untuk teks kecil. Gradasi. `#FFFFFF` area besar.
+- `--navy` sebagai warna teks di atas latar halaman (pakai `--ink`).
 - Ikon emoji, badge berkilau, animasi masuk di tiap bagian, efek miring di layar sentuh.
 - Menandai status hanya dengan warna.
 - Mengubah `portal.css` langsung di PR fitur tanpa memperbarui `index.html`.
@@ -212,6 +257,7 @@ Halaman Fase 3 (di luar contoh) mengikuti pola tabel staf + form.
 - [ ] Dibuka di 360, 768, 1280 px: tidak ada scroll horizontal.
 - [ ] Seluruh alur bisa dilakukan hanya dengan keyboard, fokus terlihat.
 - [ ] Tidak ada warna di luar token. Kontras tidak turun.
+- [ ] Halaman dicek di mode terang **dan** gelap, serta saat sistem diatur gelap tanpa pilihan tersimpan.
 - [ ] Setiap input punya label. Galat jelas dan bisa dipahami.
 - [ ] Tabel di 360 px berubah jadi kartu bertumpuk dan labelnya terbaca.
 - [ ] `prefers-reduced-motion: reduce` mematikan efek miring.
@@ -229,6 +275,6 @@ Halaman Fase 3 (di luar contoh) mengikuti pola tabel staf + form.
 
 ## 12. Status dokumen
 
-- Fakta: palet, tata letak, aturan gambar dan aksesibilitas bersumber dari PRD (K-17 dan butir terkait). Kontras dihitung dengan skrip. Tampilan diuji di 360/768/1280 px dengan Chromium: tanpa scroll horizontal dan tanpa galat konsol.
-- Keputusan desain (belum diuji pengguna): font Literata, efek rak varian A, badge dengan bentuk garis, tanpa mode gelap.
+- Fakta: palet, tata letak, aturan gambar dan aksesibilitas bersumber dari PRD (K-17 dan butir terkait). Kontras dihitung dengan skrip dan diaudit otomatis di dua mode. Tampilan diuji di 360/768/1280 px dengan Chromium: tanpa scroll horizontal dan tanpa galat konsol. Pergantian tema, penyimpanan, dan mode sistem diuji otomatis.
+- Keputusan desain (belum diuji pengguna): font Literata, efek rak varian A, badge dengan bentuk garis, mode gelap berbasis navy gelap dengan cream sebagai teks.
 - Belum diuji: Safari, Firefox, pembaca layar sungguhan, dan perangkat sentuh fisik.

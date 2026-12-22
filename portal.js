@@ -3,6 +3,20 @@
 (() => {
   'use strict';
 
+  /* 0. Tema terang/gelap. Awal: pilihan tersimpan, atau pengaturan sistem. Tombol: [data-tema] dengan aria-pressed. */
+  const akar = document.documentElement;
+  const mqGelap = matchMedia('(prefers-color-scheme: dark)');
+  const gelap = () => (akar.dataset.theme || (mqGelap.matches ? 'dark' : 'light')) === 'dark';
+  const sinkron = () => document.querySelectorAll('[data-tema]').forEach(b => b.setAttribute('aria-pressed', String(gelap())));
+  document.querySelectorAll('[data-tema]').forEach(b => b.addEventListener('click', () => {
+    const baru = gelap() ? 'light' : 'dark';
+    akar.dataset.theme = baru;
+    try { localStorage.setItem('portal-tema', baru); } catch (_) {}
+    sinkron();
+  }));
+  mqGelap.addEventListener('change', sinkron);
+  sinkron();
+
   /* 1. Drawer menu HP. Isi dikloning dari <nav data-nav>. Memakai <dialog> modal. */
   const navSumber = document.querySelector('[data-nav]');
   const pembuka = document.querySelectorAll('[data-drawer-open]');
